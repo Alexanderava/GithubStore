@@ -19,6 +19,10 @@
 
 ---
 
+> **🏷️ Based on** [OpenHub-Store/GitHub-Store](https://github.com/OpenHub-Store/GitHub-Store) — This project is a fork with major enhancements including full runtime i18n and critical bug fixes.
+
+---
+
 ## ✨ Features
 
 - 🔍 **Discover Repositories** — Browse trending and popular GitHub repositories
@@ -45,12 +49,17 @@ Download the latest release from the [Releases page](https://github.com/Alexande
 
 ## 🛠️ Tech Stack
 
-- **Language**: [Kotlin](https://kotlinlang.org/)
-- **UI Framework**: [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform)
+- **Language**: [Kotlin](https://kotlinlang.org/) 2.3.10
+- **UI Framework**: [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform) 1.10.1
 - **Architecture**: Clean Architecture (Data / Domain / Presentation)
-- **Networking**: Ktor
-- **DI**: Koin
-- **Persistence**: DataStore
+- **Networking**: [Ktor](https://ktor.io/) 3.4.0
+- **DI**: [Koin](https://insert-koin.io/) 4.1.1
+- **Persistence**: [Room](https://developer.android.com/jetpack/androidx/releases/room) 2.8.4 + [DataStore](https://developer.android.com/topic/libraries/architecture/datastore) 1.2.0
+- **Navigation**: [Compose Navigation](https://developer.android.com/develop/ui/compose/navigation) 2.9.2
+- **Image Loading**: [Landscapist](https://github.com/skydoves/landscapist) 2.9.5
+- **Markdown Rendering**: [Markdown Renderer](https://github.com/mikepenz/multiplatform-markdown-renderer) 0.39.2
+- **Serialization**: [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) 1.10.0
+- **Coroutines**: [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) 1.10.2
 
 ## 🚀 Getting Started
 
@@ -87,6 +96,16 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+## 🙏 Acknowledgments
+
+- **[OpenHub-Store/GitHub-Store](https://github.com/OpenHub-Store/GitHub-Store)** — The original project this fork is based on
+- **[JetBrains Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform)** — Cross-platform UI framework
+- **[Ktor](https://ktor.io/)** — Kotlin asynchronous HTTP framework
+- **[Koin](https://insert-koin.io/)** — Practical dependency injection framework
+- **[Room](https://developer.android.com/jetpack/androidx/releases/room)** — SQLite abstraction layer
+- **[Landscapist](https://github.com/skydoves/landscapist)** — Compose image loading library
+- **[multiplatform-markdown-renderer](https://github.com/mikepenz/multiplatform-markdown-renderer)** — Markdown rendering for Compose
 
 ---
 
