@@ -1,0 +1,136 @@
+<resources>
+    <string name="app_name">GitHub Store</string>
+
+    <!-- Apps feature -->
+    <string name="installed_apps">已安装应用</string>
+    <string name="navigate_back">返回</string>
+    <string name="check_for_updates">检查更新</string>
+    <string name="search_your_apps">搜索应用</string>
+    <string name="no_apps_found">未找到应用</string>
+    <string name="sort_apps">排序</string>
+    <string name="sort_updates_first">更新优先</string>
+    <string name="update_all">全部更新</string>
+    <string name="update">更新</string>
+    <string name="open">打开</string>
+    <string name="cancel">取消</string>
+    <string name="checking">检查中…</string>
+    <string name="updated_successfully">更新成功</string>
+    <string name="no_updates_available">暂无可用更新</string>
+    <string name="update_failed">更新失败</string>
+    <string name="error_with_message">错误：%1$s</string>
+
+    <!-- Auth -->
+    <string name="waiting_for_authorization">等待授权…</string>
+    <string name="signed_in">登录成功！</string>
+    <string name="redirecting_message">现在可以使用应用。正在跳转…</string>
+    <string name="try_again">重试</string>
+    <string name="enter_code_on_github">请在 GitHub 上输入此代码：</string>
+    <string name="copy_code">复制代码</string>
+    <string name="open_github">打开 GitHub</string>
+    <string name="sign_in_with_github">使用 GitHub 登录</string>
+    <string name="error_cancelled">已取消</string>
+    <string name="error_unknown">未知错误</string>
+
+    <!-- Search -->
+    <string name="discover_repositories">发现仓库</string>
+    <string name="search_repositories_hint">搜索仓库、描述…</string>
+    <string name="filter_by_language">按语言筛选</string>
+    <string name="results_found">找到 %1$d 个结果</string>
+    <string name="search_failed">搜索失败</string>
+    <string name="no_repositories_found">未找到仓库</string>
+
+    <!-- Sort -->
+    <string name="sort_by">排序方式</string>
+    <string name="close">关闭</string>
+    <string name="sort_most_stars">最多星标</string>
+    <string name="sort_most_forks">最多分支</string>
+    <string name="sort_best_match">最佳匹配</string>
+    <string name="sort_order_descending">降序</string>
+    <string name="sort_order_ascending">升序</string>
+
+    <!-- Profile -->
+    <string name="profile_title">个人资料</string>
+    <string name="section_appearance">外观</string>
+    <string name="section_about">关于</string>
+    <string name="section_network">网络</string>
+    <string name="theme_color">主题颜色</string>
+    <string name="version">版本</string>
+    <string name="help_support">帮助与支持</string>
+    <string name="logout">退出登录</string>
+    <string name="logout_success">已成功退出，正在跳转…</string>
+    <string name="cache_cleared">缓存已成功清除</string>
+    <string name="warning">警告！</string>
+    <string name="logout_confirmation">确定要退出登录吗？</string>
+
+    <!-- Theme -->
+    <string name="theme_dynamic">动态</string>
+    <string name="theme_ocean">海洋</string>
+    <string name="theme_purple">紫色</string>
+    <string name="theme_forest">森林</string>
+    <string name="theme_slate">石板</string>
+    <string name="theme_amber">琥珀</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system">跟随系统</string>
+
+    <!-- Navigation & Actions -->
+    <string name="open_repository">打开仓库</string>
+    <string name="open_in_browser">在浏览器中打开</string>
+    <string name="cancel_download">取消下载</string>
+    <string name="show_install_options">显示安装选项</string>
+    <string name="retry">重试</string>
+
+    <!-- Details -->
+    <string name="about_this_app">关于此应用</string>
+    <string name="install_logs">安装日志</string>
+    <string name="author">作者</string>
+    <string name="whats_new">更新内容</string>
+    <string name="installed">已安装</string>
+    <string name="update_available">有可用更新</string>
+    <string name="install_latest">安装最新版本</string>
+    <string name="reinstall">重新安装</string>
+    <string name="downloading">正在下载</string>
+    <string name="updating">正在更新</string>
+    <string name="verifying">正在验证</string>
+    <string name="installing">正在安装</string>
+
+    <!-- Stats -->
+    <string name="profile">个人资料</string>
+    <string name="forks">分支</string>
+    <string name="stars">星标</string>
+    <string name="issues">问题</string>
+
+    <!-- Home -->
+    <string name="home_category_trending">热门</string>
+    <string name="home_category_hot_release">热门发布</string>
+    <string name="home_category_most_popular">最受欢迎</string>
+    <string name="bottom_nav_home_title">首页</string>
+    <string name="bottom_nav_search_title">搜索</string>
+    <string name="bottom_nav_apps_title">应用</string>
+    <string name="bottom_nav_profile_title">个人资料</string>
+
+    <!-- Favourites -->
+    <string name="favourites">收藏</string>
+    <string name="added_to_favourites">已添加到收藏</string>
+    <string name="removed_from_favourites">已从收藏中移除</string>
+    <string name="add_to_favourites">添加到收藏</string>
+    <string name="remove_from_favourites">从收藏中移除</string>
+
+    <!-- Language -->
+    <string name="language_label">语言：</string>
+
+    <!-- Misc -->
+    <string name="uninstall">卸载</string>
+    <string name="open_app">打开</string>
+    <string name="share_repository">分享仓库</string>
+    <string name="storage">存储</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="clear">清除</string>
+    <string name="install">安装</string>
+    <string name="recently_viewed">最近查看</string>
+    <string name="translate">翻译</string>
+    <string name="read_more">阅读更多</string>
+    <string name="show_less">收起</string>
+    <string name="dismiss">关闭</string>
+    <string name="tweaks_title">调整</string>
+</resources>

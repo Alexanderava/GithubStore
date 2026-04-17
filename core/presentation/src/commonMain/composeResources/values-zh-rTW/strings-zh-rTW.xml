@@ -1,0 +1,701 @@
+<resources>
+
+    <!-- Apps feature - App -->
+    <string name="app_name">GitHub Store</string>
+
+    <!-- Apps feature - Navigation / Top bar -->
+    <string name="installed_apps">已安裝的應用程式</string>
+    <string name="navigate_back">返回</string>
+    <string name="check_for_updates">檢查更新</string>
+
+    <!-- Apps feature - Errors / messages -->
+    <string name="cannot_launch">無法啟動 %1$s</string>
+    <string name="failed_to_open">無法開啟 %1$s</string>
+    <string name="failed_to_update">更新 %1$s 失敗: %2$s</string>
+    <string name="update_failed">更新失敗</string>
+    <string name="update_all_failed">全部更新失敗: %1$s</string>
+    <string name="all_apps_updated_successfully">所有應用程式更新成功</string>
+    <string name="no_updates_available">沒有可用更新</string>
+
+    <!-- Apps feature - Search -->
+    <string name="search_your_apps">搜尋應用程式</string>
+    <string name="no_apps_found">未找到應用程式</string>
+    <string name="sort_apps">排序</string>
+    <string name="sort_updates_first">更新優先</string>
+
+    <!-- Apps feature - Actions -->
+    <string name="update_all">全部更新</string>
+    <string name="update">更新</string>
+    <string name="open">開啟</string>
+    <string name="cancel">取消</string>
+
+    <!-- Apps feature - Update states -->
+    <string name="checking">檢查中…</string>
+    <string name="updated_successfully">更新成功</string>
+    <string name="error_with_message">錯誤: %1$s</string>
+
+    <!-- Apps feature - Update all progress -->
+    <string name="updating_x_of_y">正在更新 %1$d / %2$d</string>
+    <string name="currently_uping">目前: %1$s</string>
+
+    <!-- Auth general -->
+    <string name="waiting_for_authorization">等待授權…</string>
+    <string name="signed_in">已登入!</string>
+    <string name="redirecting_message">現在可以使用應用程式了。正在跳轉…</string>
+    <string name="try_again">重試</string>
+
+    <!-- Errors -->
+    <string name="auth_error_with_message">錯誤: %1$s</string>
+
+    <!-- Device flow -->
+    <string name="enter_code_on_github">在 GitHub 上輸入此代碼:</string>
+    <string name="copy_code">複製代碼</string>
+    <string name="open_github">開啟 GitHub</string>
+
+    <!-- Logged out -->
+    <string name="unlock_full_experience">解鎖完整
+體驗</string>
+
+    <string name="more_requests">更多請求</string>
+    <string name="more_requests_description">
+        登入以獲取更高的 API 速率限制，避免中斷。
+    </string>
+
+    <string name="sign_in_with_github">使用 GitHub 登入</string>
+
+    <string name="error_cancelled">已取消</string>
+    <string name="error_unknown">未知錯誤</string>
+
+    <string name="language_label">語言:</string>
+
+    <string name="discover_repositories">探索倉庫</string>
+    <string name="search_repositories_hint">搜尋倉庫、描述…</string>
+
+    <!-- Filters -->
+    <string name="filter_by_language">依語言篩選</string>
+
+    <!-- Results -->
+    <string name="results_found">找到 %1$d 個結果</string>
+
+    <!-- Sorting -->
+    <string name="sort_by">排序方式</string>
+    <string name="close">關閉</string>
+
+    <string name="sort_most_stars">最多星標</string>
+    <string name="sort_most_forks">最多分支</string>
+    <string name="sort_best_match">最佳匹配</string>
+
+    <string name="sort_order_descending">降序</string>
+    <string name="sort_order_ascending">升序</string>
+    <string name="sort_label">排序</string>
+
+    <!-- Programming languages -->
+    <string name="language_all">所有語言</string>
+    <string name="language_kotlin">Kotlin</string>
+    <string name="language_java">Java</string>
+    <string name="language_javascript">JavaScript</string>
+    <string name="language_typescript">TypeScript</string>
+    <string name="language_python">Python</string>
+    <string name="language_swift">Swift</string>
+    <string name="language_rust">Rust</string>
+    <string name="language_go">Go</string>
+    <string name="language_csharp">C#</string>
+    <string name="language_cpp">C++</string>
+    <string name="language_c">C</string>
+    <string name="language_dart">Dart</string>
+    <string name="language_ruby">Ruby</string>
+    <string name="language_php">PHP</string>
+
+    <string name="search_failed">搜尋失敗</string>
+    <string name="no_repositories_found">未找到倉庫</string>
+
+    <!-- Profile -->
+    <string name="profile_title">個人資料</string>
+
+    <!-- Sections -->
+    <string name="section_appearance">外觀</string>
+    <string name="section_network">網路</string>
+    <string name="section_about">關於</string>
+
+    <!-- Appearance -->
+    <string name="theme_color">主題顏色</string>
+    <string name="amoled_black_theme">AMOLED 純黑主題</string>
+    <string name="amoled_black_description">深色模式使用純黑背景</string>
+    <string name="selected_color">已選顏色: %1$s</string>
+
+    <!-- About -->
+    <string name="version">版本</string>
+    <string name="help_support">說明與支援</string>
+
+    <!-- Account -->
+    <string name="logout">登出</string>
+
+    <!-- Proxy -->
+    <string name="proxy_type">代理類型</string>
+    <string name="proxy_none">無</string>
+    <string name="proxy_system">系統</string>
+    <string name="proxy_http">HTTP</string>
+    <string name="proxy_socks">SOCKS</string>
+    <string name="proxy_host">主機</string>
+    <string name="proxy_port">連接埠</string>
+    <string name="proxy_username">使用者名稱 (可選)</string>
+    <string name="proxy_password">密碼 (可選)</string>
+    <string name="proxy_save">儲存代理</string>
+    <string name="proxy_saved">代理設定已儲存</string>
+    <string name="proxy_system_description">使用裝置的代理設定</string>
+    <string name="proxy_port_error">連接埠必須為 1-65535</string>
+    <string name="proxy_none_description">直接連線，不使用代理</string>
+    <string name="failed_to_save_proxy_settings">儲存代理設定失敗</string>
+    <string name="proxy_host_required">代理主機必填</string>
+    <string name="invalid_proxy_port">無效的代理連接埠</string>
+    <string name="proxy_show_password">顯示密碼</string>
+    <string name="proxy_hide_password">隱藏密碼</string>
+    <string name="proxy_test">測試</string>
+    <string name="proxy_test_in_progress">測試中…</string>
+    <string name="proxy_test_success">連線正常 (%1$d ms)</string>
+    <string name="proxy_test_error_dns">無法解析主機。請檢查代理位址。</string>
+    <string name="proxy_test_error_unreachable">無法連線到代理伺服器。</string>
+    <string name="proxy_test_error_timeout">連線逾時。</string>
+    <string name="proxy_test_error_auth_required">需要代理驗證。</string>
+    <string name="proxy_test_error_status">意外回應: HTTP %1$d</string>
+    <string name="proxy_test_error_unknown">連線測試失敗</string>
+
+    <!-- Snackbar -->
+    <string name="logout_success">登出成功，正在跳轉…</string>
+
+    <!-- Dialog -->
+    <string name="warning">警告!</string>
+    <string name="logout_confirmation">確定要登出嗎?</string>
+
+    <!-- Theme names -->
+    <string name="theme_dynamic">動態</string>
+    <string name="theme_ocean">海洋</string>
+    <string name="theme_purple">紫色</string>
+    <string name="theme_forest">森林</string>
+    <string name="theme_slate">石板</string>
+    <string name="theme_amber">琥珀</string>
+
+    <!-- Navigation &amp; actions -->
+    <string name="open_repository">開啟倉庫</string>
+    <string name="open_in_browser">在瀏覽器中開啟</string>
+    <string name="cancel_download">取消下載</string>
+    <string name="show_install_options">顯示安裝選項</string>
+
+    <!-- Errors &amp; states -->
+    <string name="error_loading_details">載入詳細資訊出錯</string>
+    <string name="retry">重試</string>
+    <string name="no_description">沒有提供描述。</string>
+    <string name="no_release_notes">沒有發布說明。</string>
+
+    <!-- Headers -->
+    <string name="about_this_app">關於此應用程式</string>
+    <string name="install_logs">安裝日誌</string>
+    <string name="author">作者</string>
+    <string name="whats_new">新功能</string>
+
+    <!-- Install status -->
+    <string name="installed">已安裝</string>
+    <string name="update_available">有更新</string>
+    <string name="not_available">不可用</string>
+    <string name="install_latest">安裝最新版</string>
+    <string name="reinstall">重新安裝</string>
+    <string name="update_app">更新應用程式</string>
+    <string name="report_issue">回報問題</string>
+
+    <!-- Download stages -->
+    <string name="downloading">下載中</string>
+    <string name="updating">更新中</string>
+    <string name="verifying">驗證中</string>
+    <string name="installing">安裝中</string>
+    <string name="pending_install">等待安裝</string>
+
+    <!-- Uninstall / Open -->
+    <string name="uninstall">解除安裝</string>
+    <string name="open_app">開啟</string>
+    <string name="downgrade_requires_uninstall">降級需要解除安裝</string>
+    <string name="downgrade_warning_message">安裝版本 %1$s 需要先解除安裝目前版本 (%2$s)。應用程式資料將會遺失。</string>
+    <string name="uninstall_first">先解除安裝</string>
+    <string name="signing_key_changed_title">簽名金鑰已更改</string>
+    <string name="signing_key_changed_message">此應用程式的簽名憑證自首次安裝後已更改。
+
+這可能表示開發者更換了簽名金鑰，或者二進位檔案可能被竄改。
+
+預期: %1$s
+收到: %2$s</string>
+    <string name="install_anyway">仍要安裝</string>
+    <string name="verified_build">已驗證的建置</string>
+    <string name="checking_attestation">檢查中…</string>
+    <string name="unable_to_verify_attestation">無法驗證</string>
+    <string name="install_version">安裝 %1$s</string>
+    <string name="failed_to_open_app">無法開啟 %1$s</string>
+    <string name="failed_to_uninstall">無法解除安裝 %1$s</string>
+
+    <!-- Install helpers -->
+    <string name="open_in_obtainium">在 Obtainium 中開啟</string>
+    <string name="obtainium_description">自動管理更新</string>
+    <string name="inspect_with_appmanager">使用 AppManager 檢查</string>
+    <string name="appmanager_description">檢查權限、追蹤器和安全性</string>
+
+    <!-- Author -->
+    <string name="profile">個人資料</string>
+
+    <!-- Stats -->
+    <string name="forks">分支</string>
+    <string name="stars">星標</string>
+    <string name="issues">問題</string>
+
+    <!-- Misc -->
+    <string name="by_author">作者: %1$s</string>
+    <string name="installed_version">• 已安裝: %1$s</string>
+    <string name="architecture_compatible">架構相容</string>
+    <string name="update_to_version">更新到 %1$s</string>
+
+    <!-- General -->
+    <string name="error_load_details">載入詳細資訊失敗</string>
+    <string name="installer_saved_downloads">安裝程式已儲存到下載資料夾</string>
+
+    <!-- Download / install states -->
+    <string name="log_download_started">開始下載</string>
+    <string name="log_downloaded">已下載</string>
+    <string name="log_update_started">開始更新</string>
+    <string name="log_installed">已安裝</string>
+    <string name="log_updated">已更新</string>
+    <string name="log_cancelled">已取消</string>
+    <string name="log_install_started">開始安裝</string>
+    <string name="log_error">錯誤</string>
+    <string name="log_error_with_message">錯誤: %1$s</string>
+
+    <!-- External tools -->
+    <string name="log_prepare_appmanager">準備使用 AppManager</string>
+    <string name="log_opened_appmanager">已在 AppManager 中開啟</string>
+    <string name="log_permission_blocked">安裝權限被裝置策略阻止</string>
+    <string name="log_opened_external_installer">已使用外部安裝程式開啟</string>
+
+    <!-- External installer -->
+    <string name="install_permission_unavailable">安裝權限不可用</string>
+    <string name="install_permission_blocked_message">APK 下載成功，但此裝置不允許直接安裝。是否使用外部安裝程式開啟?</string>
+    <string name="open_with_external_installer">使用外部安裝程式開啟</string>
+    <string name="external_installer_description">使用第三方應用程式安裝 APK</string>
+
+    <!-- Errors -->
+    <string name="error_generic">錯誤: %1$s</string>
+    <string name="error_asset_not_supported">不支援的資源類型 .%1$s</string>
+    <string name="error_file_not_found">找不到下載的檔案</string>
+
+    <string name="home_category_trending">熱門趨勢</string>
+    <string name="home_category_hot_release">熱門發布</string>
+    <string name="home_category_most_popular">最受歡迎</string>
+
+    <string name="home_topic_privacy">隱私</string>
+    <string name="home_topic_media">媒體</string>
+    <string name="home_topic_productivity">生產力</string>
+    <string name="home_topic_networking">網路</string>
+    <string name="home_topic_dev_tools">開發工具</string>
+
+    <string name="home_finding_repositories">正在尋找倉庫…</string>
+    <string name="home_loading_more">載入更多…</string>
+    <string name="home_no_more_repositories">沒有更多倉庫</string>
+    <string name="home_retry">重試</string>
+    <string name="home_failed_to_load_repositories">載入倉庫失敗</string>
+    <string name="home_view_details">查看詳細資訊</string>
+
+    <string name="updated_just_now">剛剛更新</string>
+    <string name="updated_hours_ago">%1$d 小時前更新</string>
+    <string name="updated_yesterday">昨天更新</string>
+    <string name="updated_days_ago">%1$d 天前更新</string>
+    <string name="updated_on_date">更新於 %1$s</string>
+
+    <string name="rate_limit_exceeded">超出速率限制</string>
+    <string name="rate_limit_used_all">你已使用全部 %1$d 次 API 請求。</string>
+    <string name="rate_limit_used_all_free">你已使用全部 %1$d 次免費 API 請求。</string>
+    <string name="rate_limit_resets_in_minutes">%1$d 分鐘後重置</string>
+    <string name="rate_limit_tip_sign_in">💡 登入可獲得每小時 5,000 次請求，而不是 60 次!</string>
+    <string name="rate_limit_sign_in">登入</string>
+    <string name="rate_limit_ok">確定</string>
+    <string name="rate_limit_close">關閉</string>
+
+    <string name="system_font">系統字體</string>
+    <string name="system_font_description">使用裝置字體以獲得更好的可讀性</string>
+
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system">跟隨系統</string>
+
+    <string name="added_to_favourites">已新增至收藏</string>
+    <string name="removed_from_favourites">已從收藏移除</string>
+    <string name="add_to_favourites">新增至收藏</string>
+    <string name="remove_from_favourites">從收藏移除</string>
+    <string name="favourites">收藏</string>
+    <string name="recently_viewed">最近瀏覽</string>
+    <string name="profile_recently_viewed_description">你造訪過的倉庫</string>
+
+    <string name="added_just_now">剛剛新增</string>
+    <string name="added_hours_ago">%1$d 小時前新增</string>
+    <string name="added_yesterday">昨天新增</string>
+    <string name="added_days_ago">%1$d 天前新增</string>
+    <string name="added_on_date">新增於 %1$s</string>
+
+    <string name="starred_repositories">星標倉庫</string>
+    <string name="repository_starred">已星標倉庫</string>
+    <string name="repository_not_starred">未星標倉庫</string>
+    <string name="star_from_github">你可以在 GitHub 上星標倉庫</string>
+    <string name="unstar_from_github">你可以在 GitHub 上取消星標</string>
+
+    <string name="sign_in_required">需要登入</string>
+    <string name="sign_in_with_github_for_stars">使用 GitHub 登入以查看你的星標倉庫</string>
+    <string name="no_starred_repos">沒有星標倉庫</string>
+    <string name="star_repos_hint">在 GitHub 上星標有可安裝版本的倉庫，它們會顯示在這裡</string>
+    <string name="last_synced">最後同步</string>
+    <string name="just_now">剛剛</string>
+    <string name="minutes_ago">%d 分鐘前</string>
+    <string name="hours_ago">%d 小時前</string>
+    <string name="days_ago">%d 天前</string>
+    <string name="dismiss">關閉</string>
+    <string name="sync_starred_failed">同步星標倉庫失敗</string>
+
+    <string name="developer_profile_title">開發者資料</string>
+    <string name="open_developer_profile">開啟開發者資料</string>
+
+    <string name="failed_to_load_repositories">載入倉庫失敗</string>
+    <string name="failed_to_load_profile">載入資料失敗</string>
+
+    <!-- Developer Profile - Stats -->
+    <string name="repositories">倉庫</string>
+    <string name="followers">追蹤者</string>
+    <string name="following">追蹤中</string>
+
+    <!-- Developer Profile - Filter &amp; Sort -->
+    <string name="search_repositories">搜尋倉庫…</string>
+    <string name="clear_search">清除搜尋</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_with_releases">有發布</string>
+    <string name="filter_installed">已安裝</string>
+    <string name="filter_favorites">收藏</string>
+    <string name="sort">排序</string>
+    <string name="sort_recently_updated">最近更新</string>
+    <string name="sort_name">名稱</string>
+
+    <!-- Developer Profile - Repository Count -->
+    <string name="repository_singular">個倉庫</string>
+    <string name="repositories_plural">個倉庫</string>
+    <string name="showing_x_of_y_repositories">顯示 %1$d / %2$d 個倉庫</string>
+
+    <!-- Developer Profile - Empty States -->
+    <string name="no_repos_with_releases">沒有可安裝版本的倉庫</string>
+    <string name="no_installed_repos">沒有已安裝的倉庫</string>
+    <string name="no_favorite_repos">沒有收藏的倉庫</string>
+
+    <!-- Developer Profile - Repository Item -->
+    <string name="updated_x_ago">%1$s 前更新</string>
+    <string name="has_release">有發布</string>
+
+    <string name="time_years_ago">%1$d 年前</string>
+    <string name="time_months_ago">%1$d 個月前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+    <string name="time_hours_ago">%1$d 小時前</string>
+    <string name="time_minutes_ago">%1$d 分鐘前</string>
+
+    <!-- Developer Profile - Count Formatting -->
+    <string name="count_millions">%1$dM</string>
+    <string name="count_thousands">%1$dk</string>
+
+    <string name="released_just_now">剛剛發布</string>
+    <string name="released_hours_ago">%1$d 小時前發布</string>
+    <string name="released_yesterday">昨天發布</string>
+    <string name="released_days_ago">%1$d 天前發布</string>
+    <string name="released_on_date">發布於 %1$s</string>
+
+    <string name="bottom_nav_home_title">首頁</string>
+    <string name="bottom_nav_search_title">搜尋</string>
+    <string name="bottom_nav_apps_title">應用</string>
+    <string name="bottom_nav_profile_title">我的</string>
+    <string name="bottom_nav_profile_tweaks">調整</string>
+
+    <string name="forked_repository">分支</string>
+
+    <!-- Assets and Version picker -->
+    <string name="category_stable">穩定版</string>
+    <string name="category_pre_release">預發布</string>
+    <string name="category_all">全部</string>
+    <string name="select_version">選擇版本</string>
+    <string name="pre_release_badge">預發布</string>
+    <string name="latest_badge">最新</string>
+    <string name="no_version_selected">未選擇版本</string>
+    <string name="versions_title">版本</string>
+    <string name="assets_title">資源</string>
+    <string name="no_assets_selected">無資源</string>
+    <string name="no_assets_in_list">此發布沒有關聯的資源</string>
+    <string name="assets_selection_label">選擇資源選項</string>
+    <string name="multiple_assets_info_dialog_title">有多個資源可用</string>
+    <string name="multiple_assets_info_dialog_text">此發布有多個可安裝檔案和應用程式下載器可用。請查看清單並選擇適合你裝置的版本。</string>
+    <string name="icon_content_description_info">資訊</string>
+
+    <!-- Apps feature - Last checked -->
+    <string name="last_checked">最後檢查: %1$s</string>
+    <string name="last_checked_never">從未檢查</string>
+    <string name="last_checked_just_now">剛剛</string>
+    <string name="last_checked_minutes_ago">%1$d 分鐘前</string>
+    <string name="last_checked_hours_ago">%1$d 小時前</string>
+    <string name="checking_for_updates">檢查更新中…</string>
+
+    <!-- Track app feature -->
+    <string name="track_this_app">追蹤此應用程式</string>
+    <string name="app_tracked_successfully">應用程式已新增至追蹤清單</string>
+    <string name="failed_to_track_app">追蹤應用程式失敗: %1$s</string>
+    <string name="already_tracked">應用程式已在追蹤中</string>
+
+    <!-- Profile section -->
+    <string name="profile_sign_in_title">登入 GitHub</string>
+    <string name="profile_sign_in_description">解鎖完整體驗。管理應用程式、同步偏好設定、更快瀏覽。</string>
+    <string name="profile_repos">倉庫</string>
+    <string name="profile_login">登入</string>
+    <string name="profile_stars_description">你在 GitHub 上的星標倉庫</string>
+    <string name="profile_favourites_description">你本地儲存的收藏倉庫</string>
+
+    <!-- Session expired dialog -->
+    <string name="session_expired_title">工作階段已過期</string>
+    <string name="session_expired_message">你的 GitHub 工作階段已過期或權杖已被撤銷。請重新登入以繼續使用認證功能。</string>
+    <string name="session_expired_hint">你仍可以訪客身分瀏覽，但 API 請求有限。</string>
+    <string name="sign_in_again">重新登入</string>
+    <string name="continue_as_guest">繼續作為訪客</string>
+
+    <!-- Logout improvements -->
+    <string name="logout_revocation_note">這將清除你的本機工作階段和快取資料。要完全撤銷存取權限，請前往 GitHub 設定 > 應用程式。</string>
+
+    <!-- Auth UI improvements -->
+    <string name="auth_code_expires_in">代碼將在 %1$s 後過期</string>
+    <string name="auth_error_code_expired">裝置代碼已過期。</string>
+    <string name="auth_hint_try_again">請重新登入以取得新代碼。</string>
+    <string name="auth_hint_check_connection">請檢查網路連線後重試。</string>
+    <string name="auth_hint_denied">你拒絕了授權請求。如果是誤操作，請重試。</string>
+    <string name="auth_check_status">我已授權</string>
+    <string name="auth_polling_status">檢查中…</string>
+    <string name="auth_rate_limited">速率受限 — %1$ds 後重試</string>
+
+    <!-- Read More / Show Less -->
+    <string name="read_more">閱讀更多</string>
+    <string name="show_less">收起</string>
+
+    <string name="share_repository">分享倉庫</string>
+    <string name="failed_to_share_link">分享連結失敗</string>
+    <string name="link_copied_to_clipboard">連結已複製到剪貼簿</string>
+
+    <!-- Translation feature -->
+    <string name="translate">翻譯</string>
+    <string name="translating">翻譯中…</string>
+    <string name="show_original">顯示原文</string>
+    <string name="translated_to">翻譯為 %1$s</string>
+    <string name="translate_to">翻譯為…</string>
+    <string name="search_language">搜尋語言</string>
+    <string name="change_language">變更語言</string>
+    <string name="translation_failed">翻譯失敗。請重試。</string>
+    <string name="translation_error_retry">重試</string>
+    <string name="translated_from">自動偵測: %1$s</string>
+    <string name="select_language">選擇語言</string>
+
+    <!-- Search - GitHub Link -->
+    <string name="open_github_link">開啟 GitHub 連結</string>
+    <string name="clipboard_link_detected">剪貼簿偵測到 GitHub 連結</string>
+    <string name="auto_detect_clipboard_links">自動偵測剪貼簿連結</string>
+    <string name="auto_detect_clipboard_description">開啟搜尋時自動偵測剪貼簿中的 GitHub 連結</string>
+    <string name="detected_links">偵測到的連結</string>
+    <string name="open_in_app">在應用程式中開啟</string>
+    <string name="no_github_link_in_clipboard">剪貼簿中沒有 GitHub 連結</string>
+
+    <string name="storage">儲存空間</string>
+    <string name="downloaded_packages">已下載套件</string>
+    <string name="downloaded_packages_description">來自 GitHub 發布的 APK 和安裝程式</string>
+    <string name="current_size">目前大小:</string>
+    <string name="delete_all">全部刪除</string>
+    <string name="delete_downloads_confirmation_title">刪除所有下載?</string>
+    <string name="delete_downloads_confirmation_message">這將永久刪除所有下載的 APK 和安裝程式 (%1$s)。你可以隨時重新下載。</string>
+    <string name="downloads_cleared">所有已下載套件已刪除。</string>
+    <!-- Legacy keys kept for compatibility -->
+    <string name="clear_cache">清除快取</string>
+    <string name="clear">清除</string>
+    <string name="cache_cleared">快取正在逐步清除。</string>
+
+    <string name="sponsor_title">支援 GitHub Store</string>
+    <string name="sponsor_button">支援專案</string>
+    <string name="sponsor_hero_title">永遠免費。
+由你資助。</string>
+    <string name="sponsor_hero_subtitle">你的支援讓 GitHub Store 保持免費、獨立和積極維護 — 無廣告、無追蹤，只是更好的開原始應用程式安裝方式。</string>
+
+    <string name="sponsor_personal_note">我在完成學業的同時獨自建置和維護這個專案。每一筆貢獻 — 無論大小 — 都直接用於伺服器成本、開發和保持應用程式無廣告。</string>
+
+    <string name="sponsor_kodee_title">為 GitHub Store 投票!</string>
+    <string name="sponsor_kodee_subtitle">GitHub Store 已獲得 KotlinConf 2026 金 Kodee 獎提名。</string>
+
+    <string name="sponsor_kodee_register">1. 註冊</string>
+    <string name="sponsor_kodee_vote">2. 投票</string>
+    <string name="sponsor_kodee_deadline">投票截止 3 月 22 日</string>
+
+    <string name="sponsor_kodee_step1">1. 在平台上註冊 (使用 Google 登入)</string>
+    <string name="sponsor_kodee_step2">2. 點擊下方"投票"</string>
+    <string name="sponsor_kodee_step3">3. 找到 Usmon Narzullayev 並點擊"投票"</string>
+
+    <string name="sponsor_github_sponsors">GitHub 贊助</string>
+    <string name="sponsor_github_sponsors_desc">按月或一次性 — 直接資助開發</string>
+
+    <string name="sponsor_buy_me_a_coffee">請我喝咖啡</string>
+    <string name="sponsor_buy_me_a_coffee_desc">快速一次性貢獻</string>
+
+    <string name="sponsor_other_ways_title">其他幫助方式</string>
+
+    <string name="sponsor_star_repo">星標倉庫</string>
+    <string name="sponsor_star_repo_desc">提高知名度，幫助更多人發現</string>
+
+    <string name="sponsor_report_bugs">回報 bug</string>
+    <string name="sponsor_report_bugs_desc">每個回報都讓應用程式對所有人更好</string>
+
+    <string name="sponsor_share">分享給朋友</string>
+    <string name="sponsor_share_desc">口碑是最好的行銷</string>
+
+    <string name="sponsor_thank_you">每一筆貢獻 — 無論資金與否 — 都產生真正的影響。感謝你成為其中一員。</string>
+
+    <!-- Installation method settings -->
+    <string name="section_installation">安裝</string>
+    <string name="installer_type_default">預設</string>
+    <string name="installer_type_default_description">標準系統安裝對話方塊</string>
+    <string name="installer_type_shizuku">Shizuku</string>
+    <string name="installer_type_shizuku_description">無提示靜默安裝</string>
+    <string name="shizuku_status_not_installed">未安裝 Shizuku</string>
+    <string name="shizuku_status_not_running">Shizuku 未執行</string>
+    <string name="shizuku_status_permission_needed">需要權限</string>
+    <string name="shizuku_status_ready">就緒</string>
+    <string name="shizuku_grant_permission">授予權限</string>
+    <string name="shizuku_install_hint">安裝 Shizuku 以啟用靜默安裝</string>
+    <string name="shizuku_start_hint">啟動 Shizuku 以啟用靜默安裝</string>
+    <string name="shizuku_install_failed_fallback">Shizuku 安裝失敗，使用標準安裝程式</string>
+    <string name="auto_update_title">自動更新應用程式</string>
+    <string name="auto_update_description">透過 Shizuku 在背景自動下載和安裝更新</string>
+
+    <string name="section_updates">更新</string>
+    <string name="update_check_interval_title">更新檢查間隔</string>
+    <string name="update_check_interval_description">背景檢查應用程式更新的頻率</string>
+    <string name="interval_3h">3小時</string>
+    <string name="interval_6h">6小時</string>
+    <string name="interval_12h">12小時</string>
+    <string name="interval_24h">24小時</string>
+
+    <string name="add_by_link">透過連結新增</string>
+    <string name="link_app_title">將應用程式連結到倉庫</string>
+    <string name="pick_installed_app">選擇一個已安裝的應用程式與 GitHub 倉庫連結</string>
+    <string name="search_apps_hint">搜尋應用程式…</string>
+    <string name="enter_repo_url">GitHub 倉庫 URL</string>
+    <string name="repo_url_hint">github.com/擁有者/倉庫</string>
+    <string name="validating_repo">驗證中…</string>
+    <string name="link_and_track">連結並追蹤</string>
+    <string name="checking_release">檢查最新發布…</string>
+    <string name="downloading_for_verification">下載 APK 進行驗證…</string>
+    <string name="verifying_signing_key">驗證簽名金鑰…</string>
+    <string name="package_name_mismatch">套件名稱不匹配: APK 是 %1$s，但選擇的應用程式是 %2$s</string>
+    <string name="signing_key_mismatch_link">簽名金鑰不匹配: 此倉庫中的 APK 由與已安裝應用程式不同的開發者簽名</string>
+    <string name="select_asset_title">選擇安裝程式</string>
+    <string name="select_asset_description">選擇要與已安裝應用程式驗證的 APK</string>
+    <string name="download_failed">下載失敗</string>
+    <string name="export_apps">匯出</string>
+    <string name="import_apps">匯入</string>
+    <string name="import_apps_title">匯入應用程式</string>
+    <string name="import_apps_description">貼上匯出的 JSON 以恢復你的追蹤應用程式</string>
+    <string name="import_apps_hint">在此處貼上匯出的 JSON…</string>
+
+    <string name="include_pre_releases_title">包含預發布</string>
+    <string name="include_pre_releases_description">檢查更新時追蹤預發布版本。停用時，只考慮穩定版。</string>
+    <string name="confirm_uninstall_title">解除安裝應用程式?</string>
+    <string name="confirm_uninstall_message">確定要解除安裝 %1$s 嗎? 此操作無法撤銷，應用程式資料可能會遺失。</string>
+
+    <string name="invalid_github_url">無效的 GitHub URL。使用格式: github.com/擁有者/倉庫</string>
+    <string name="repo_not_found">未找到倉庫: %1$s/%2$s</string>
+    <string name="rate_limit_try_again">GitHub API 速率限制已超出。請稍後再試。</string>
+    <string name="failed_to_link">連結失敗: %1$s</string>
+    <string name="failed_to_load_apps">載入已安裝的應用程式失敗</string>
+    <string name="app_linked_success">%1$s 已連結到 %2$s/%3$s</string>
+    <string name="export_failed">匯出失敗: %1$s</string>
+    <string name="import_failed">匯入失敗: %1$s</string>
+    <string name="imported_apps_summary">已匯入 %1$d 個應用程式</string>
+    <string name="imported_skipped">，跳過 %1$d 個</string>
+    <string name="imported_failed">，失敗 %1$d 個</string>
+    <string name="update_package_mismatch">套件不匹配: APK 是 %1$s，但已安裝的應用程式是 %2$s。更新已被阻止。</string>
+    <string name="update_signing_key_mismatch">簽名金鑰不匹配: 更新由不同的開發者簽名。更新已被阻止。</string>
+
+    <string name="liquid_glass_option_title">液態玻璃效果</string>
+    <string name="liquid_glass_option_description">以平滑的玻璃質感提升介面外觀</string>
+
+    <string name="scrollbar_option_title">捲軸</string>
+    <string name="scrollbar_option_description">在可捲動清單上顯示捲軸 (桌面)</string>
+
+    <string name="hide_seen_title">隱藏已瀏覽的倉庫</string>
+    <string name="hide_seen_description">從探索動態流中隱藏你已瀏覽過的倉庫</string>
+    <string name="clear_seen_history">清除瀏覽歷史記錄</string>
+    <string name="clear_seen_history_description">重置所有已瀏覽的倉庫，讓它們重新出現在動態流中</string>
+    <string name="seen_history_cleared">瀏覽歷史記錄已清除</string>
+    <string name="seen_badge">已瀏覽</string>
+
+    <!-- Search history -->
+    <string name="recent_searches">最近搜尋</string>
+    <string name="clear_all_history">全部清除</string>
+    <string name="remove_search_history_item">移除</string>
+
+    <string name="tweaks_title">調整</string>
+
+    <!-- Per-app pre-release toggle -->
+    <string name="pre_releases">預發布版本</string>
+
+    <!-- Monorepo support -->
+    <string name="asset_filter_label">資源篩選</string>
+    <string name="asset_filter_placeholder">例如: ente-auth</string>
+    <string name="asset_filter_help">只安裝符合此模式 (正規表達式) 的資源。適用於發布多個應用程式的 monorepo。</string>
+    <string name="asset_filter_invalid">無效的正規表達式</string>
+    <string name="asset_filter_no_match">沒有資源符合此篩選</string>
+    <string name="asset_none_available">此發布中沒有可安裝的資源</string>
+    <plurals name="asset_filter_visible_count">
+        <item quantity="one">顯示 %1$d / %2$d 個資源</item>
+        <item quantity="other">顯示 %1$d / %2$d 個資源</item>
+    </plurals>
+    <string name="fallback_older_releases_title">回退到舊版本</string>
+    <string name="fallback_older_releases_description">回溯過去的發布直到找到符合篩選的版本。適用於最新發布屬於兄弟應用程式的 monorepo。</string>
+    <string name="advanced_settings_title">進階篩選</string>
+    <string name="advanced_settings_description">設定此應用程式在倉庫中的比對方式。當倉庫發布多個應用程式時使用這些設定。</string>
+    <string name="advanced_settings_open">開啟進階篩選</string>
+    <string name="advanced_save">儲存</string>
+    <string name="advanced_preview_title">預覽</string>
+    <string name="advanced_preview_refresh">重新整理預覽</string>
+    <string name="advanced_preview_pending">輸入篩選條件以預覽符合的資源。</string>
+    <string name="advanced_preview_no_match">最近的視窗中沒有包含符合資源的發布。嘗試啟用回退到舊版本或調整正規表達式。</string>
+    <string name="advanced_preview_failed">無法載入預覽。請檢查連線後重試。</string>
+    <plurals name="advanced_preview_release">
+        <item quantity="one">符合於 %1$s · %2$d 個資源</item>
+        <item quantity="other">符合於 %1$s · %2$d 個資源</item>
+    </plurals>
+
+    <!-- Preferred-variant feature -->
+    <string name="variant_picker_title">首選變體</string>
+    <string name="variant_picker_description">選擇更新時應安裝哪個 APK 變體。此選擇會在各版本之間記住。</string>
+    <string name="variant_picker_no_assets">最新發布中沒有可安裝的資源。</string>
+    <string name="variant_picker_no_pinnable">此發布沒有可固定的版本標記變體。自動選擇器將繼續為你的裝置選擇最佳資源。</string>
+    <string name="variant_picker_load_failed">無法載入變體。請檢查連線後重試。</string>
+    <string name="variant_picker_save_failed">無法儲存你的選擇。請重試。</string>
+    <string name="variant_picker_stale_title">變體已更改 — 重新選擇</string>
+    <string name="variant_picker_stale_was">之前: %1$s</string>
+    <string name="variant_picker_auto_title">自動</string>
+    <string name="variant_picker_auto_subtitle">讓 GitHub Store 為你的裝置選擇最佳變體</string>
+    <string name="variant_picker_pinned">固定到: %1$s</string>
+    <string name="variant_stale_hint">變體已更改 — 點擊更新重新選擇</string>
+    <string name="variant_label_inline">變體: %1$s</string>
+    <string name="variant_picker_unpin">取消固定</string>
+    <string name="variant_picker_pinned_badge">已固定</string>
+    <string name="variant_picker_open">選擇變體</string>
+    <string name="variant_picker_open_filter">調整篩選器</string>
+    <string name="variant_first_pin_toast">未來的更新將優先選擇 %1$s 變體。隨時可在應用程式設定中更改。</string>
+    <string name="variant_first_pin_toast_generic">未來的更新將優先選擇此變體。隨時可在應用程式設定中更改。</string>
+    <string name="variant_unpinned_toast">變體固定已取消。更新將使用自動選擇器。</string>
+    <string name="advanced_filter_variant_relation">篩選器決定考量哪些資源。變體固定決定安裝其中的哪一個。</string>
+    <!-- Pending install -->
+    <string name="install">安裝</string>
+    <string name="ready_to_install">準備安裝</string>
+    <string name="install_ready">安裝（就緒）</string>
+
+    <!-- Language switching -->
+    <string name="language_restart_hint">重新啟動應用程式以套用新的語言設定</string>
+</resources>
